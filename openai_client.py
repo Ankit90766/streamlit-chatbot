@@ -6,7 +6,7 @@ load_dotenv()
 
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-CONVERSATION_ID = "conv_6986d6f6ac708190b7e00c5fe74b053104bff3578b191aca"
+CONVERSATION_ID = "conv_69878ea6512c8196aa51bd9ac5de6a70038d19b2168e28b6"
 
 def send_message(user_text):
     response = client.responses.create(

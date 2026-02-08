@@ -1,9 +1,9 @@
 import streamlit as st
 from openai_client import send_message
 
-st.set_page_config(page_title="Mental Health Chatbot", page_icon="🧠")
+st.set_page_config(page_title="Chatbot", page_icon="🧠")
 
-st.title("🧠 Mental Health Intake Assistant")
+st.title(" Chat Assistant")
 st.caption("A calm, supportive conversation space")
 
 # Initialize chat history
